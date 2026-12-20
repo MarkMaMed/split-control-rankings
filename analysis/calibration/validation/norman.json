@@ -1,0 +1,242 @@
+{
+  "schema_version": 1,
+  "dataset": "norman",
+  "archive_dataset": "norman_from_scfoundation",
+  "jobs": 50,
+  "sources": {
+    "parameters_md5": "16a800b188229f8457571a416c35921c",
+    "predictions_md5": "8d37871d0a442f721e2c3c7d22efffbe",
+    "control_sha256": "e2c5fde43ff346ac2855d1feff61bae6f82b76313e0b1c283067b8cdfe29fce8",
+    "control_cells": 7275
+  },
+  "fit": {
+    "split": "official validation",
+    "centering": "Within each validation condition across all named features after subtracting control",
+    "coefficient": "Sum of centered prediction times centered observation divided by sum of squared centered predictions",
+    "control": "Float64 column mean of 7275 measured control cells in C.npy",
+    "clipping": false,
+    "nonpositive_action": "do not apply"
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "jobs": 10,
+      "features": 19264,
+      "train_conditions": 163,
+      "validation_conditions": 31,
+      "test_conditions": 31,
+      "validation_observed_rows": 31,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": 1.2017615472537102e-05,
+      "models": {
+        "gears": {
+          "coefficient": 0.42935955311087964,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 1409.6076255536523,
+          "denominator": 3283.0470763733751
+        },
+        "scgpt": {
+          "coefficient": 1.4964648567054009,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 397.83182764673177,
+          "denominator": 265.84775837809752
+        },
+        "scfoundation": {
+          "coefficient": 0.332683872308499,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 899.89339502831956,
+          "denominator": 2704.9504647879207
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "jobs": 10,
+      "features": 19264,
+      "train_conditions": 163,
+      "validation_conditions": 31,
+      "test_conditions": 31,
+      "validation_observed_rows": 31,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": 1.2017615472537102e-05,
+      "models": {
+        "gears": {
+          "coefficient": 0.95835268641045079,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 630.76826600968161,
+          "denominator": 658.17968160787439
+        },
+        "scgpt": {
+          "coefficient": 1.0231967921492751,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 510.68264752473789,
+          "denominator": 499.10501229389507
+        },
+        "scfoundation": {
+          "coefficient": 0.19853144645384749,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 838.57193795600904,
+          "denominator": 4223.8746200388532
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "jobs": 10,
+      "features": 19264,
+      "train_conditions": 163,
+      "validation_conditions": 31,
+      "test_conditions": 31,
+      "validation_observed_rows": 31,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": 1.2017615472537102e-05,
+      "models": {
+        "gears": {
+          "coefficient": 0.84555446725745531,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 889.70723298138955,
+          "denominator": 1052.2175299565777
+        },
+        "scgpt": {
+          "coefficient": 1.4429679506600313,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 527.66115847346236,
+          "denominator": 365.67767027126536
+        },
+        "scfoundation": {
+          "coefficient": 0.27017987809979732,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 858.96295347476871,
+          "denominator": 3179.2262233440288
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "jobs": 10,
+      "features": 19264,
+      "train_conditions": 163,
+      "validation_conditions": 31,
+      "test_conditions": 31,
+      "validation_observed_rows": 31,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": 1.2017615472537102e-05,
+      "models": {
+        "gears": {
+          "coefficient": 0.75046897578917182,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 1007.3929260772333,
+          "denominator": 1342.3511944886029
+        },
+        "scgpt": {
+          "coefficient": 1.0251957597495098,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 418.35917740504931,
+          "denominator": 408.07735832546621
+        },
+        "scfoundation": {
+          "coefficient": 0.26909576472171004,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 765.26536525501456,
+          "denominator": 2843.8402441838011
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "jobs": 10,
+      "features": 19264,
+      "train_conditions": 163,
+      "validation_conditions": 31,
+      "test_conditions": 31,
+      "validation_observed_rows": 31,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": 1.2017615472537102e-05,
+      "models": {
+        "gears": {
+          "coefficient": 0.78469668576913387,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 791.68044981991341,
+          "denominator": 1008.8999535456611
+        },
+        "scgpt": {
+          "coefficient": 1.0197258740546351,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 348.2147943548141,
+          "denominator": 341.47882604002393
+        },
+        "scfoundation": {
+          "coefficient": 0.2094789301522009,
+          "status": "ok_positive",
+          "validation_rows": 31,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 971.84143890681094,
+          "denominator": 4639.3278703528849
+        }
+      }
+    }
+  ]
+}

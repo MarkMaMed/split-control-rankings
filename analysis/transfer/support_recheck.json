@@ -1,0 +1,122 @@
+{
+  "hepg2_0": {
+    "geometric": 935,
+    "dyadic": 365,
+    "extra": 0,
+    "total": 1300
+  },
+  "hepg2_1": {
+    "geometric": 947,
+    "dyadic": 353,
+    "extra": 0,
+    "total": 1300
+  },
+  "hepg2_2": {
+    "geometric": 955,
+    "dyadic": 345,
+    "extra": 0,
+    "total": 1300
+  },
+  "hepg2_3": {
+    "geometric": 933,
+    "dyadic": 367,
+    "extra": 0,
+    "total": 1300
+  },
+  "hepg2_4": {
+    "geometric": 938,
+    "dyadic": 357,
+    "extra": 0,
+    "total": 1295
+  },
+  "jurkat_0": {
+    "geometric": 804,
+    "dyadic": 676,
+    "extra": 0,
+    "total": 1480
+  },
+  "jurkat_1": {
+    "geometric": 827,
+    "dyadic": 653,
+    "extra": 0,
+    "total": 1480
+  },
+  "jurkat_2": {
+    "geometric": 778,
+    "dyadic": 702,
+    "extra": 0,
+    "total": 1480
+  },
+  "jurkat_3": {
+    "geometric": 775,
+    "dyadic": 705,
+    "extra": 0,
+    "total": 1480
+  },
+  "jurkat_4": {
+    "geometric": 801,
+    "dyadic": 673,
+    "extra": 1,
+    "total": 1475
+  },
+  "k562_0": {
+    "geometric": 739,
+    "dyadic": 596,
+    "extra": 0,
+    "total": 1335
+  },
+  "k562_1": {
+    "geometric": 720,
+    "dyadic": 615,
+    "extra": 0,
+    "total": 1335
+  },
+  "k562_2": {
+    "geometric": 664,
+    "dyadic": 671,
+    "extra": 0,
+    "total": 1335
+  },
+  "k562_3": {
+    "geometric": 703,
+    "dyadic": 627,
+    "extra": 0,
+    "total": 1330
+  },
+  "k562_4": {
+    "geometric": 696,
+    "dyadic": 634,
+    "extra": 0,
+    "total": 1330
+  },
+  "rpe1_0": {
+    "geometric": 1013,
+    "dyadic": 442,
+    "extra": 0,
+    "total": 1455
+  },
+  "rpe1_1": {
+    "geometric": 1004,
+    "dyadic": 450,
+    "extra": 1,
+    "total": 1455
+  },
+  "rpe1_2": {
+    "geometric": 1003,
+    "dyadic": 452,
+    "extra": 0,
+    "total": 1455
+  },
+  "rpe1_3": {
+    "geometric": 1012,
+    "dyadic": 443,
+    "extra": 0,
+    "total": 1455
+  },
+  "rpe1_4": {
+    "geometric": 997,
+    "dyadic": 453,
+    "extra": 0,
+    "total": 1450
+  }
+}

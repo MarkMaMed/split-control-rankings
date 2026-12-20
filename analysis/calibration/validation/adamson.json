@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "dataset": "adamson",
+  "archive_dataset": "adamson",
+  "jobs": 34,
+  "sources": {
+    "local_subset_sha256": "e88563d4983f3027f9702a6b92889966ed705eb7e15b0313f88c1344eb3b4518",
+    "upstream_parameters_md5": "b3a58e203a11c4abf1ebd04dd7a9bf68",
+    "upstream_predictions_md5": "e6055477fb2c4dfbdde12997d1b6e006"
+  },
+  "fit": {
+    "split": "official validation",
+    "centering": "Within each validation condition across all named features after subtracting control",
+    "coefficient": "Sum of centered prediction times centered observation divided by sum of squared centered predictions",
+    "control": "Measured ctrl vector in the archived ground-truth job",
+    "clipping": false,
+    "nonpositive_action": "do not apply"
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "jobs": 17,
+      "features": 5060,
+      "train_conditions": 55,
+      "validation_conditions": 6,
+      "test_conditions": 21,
+      "validation_observed_rows": 6,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": null,
+      "models": {
+        "gears": {
+          "coefficient": 0.88123774815126665,
+          "status": "ok_positive",
+          "validation_rows": 6,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 195.41806859593359,
+          "denominator": 221.75408282940415
+        },
+        "scgpt": {
+          "coefficient": 0.81932145818140667,
+          "status": "ok_positive",
+          "validation_rows": 6,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 162.16715336192229,
+          "denominator": 197.92860511901389
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "jobs": 17,
+      "features": 5060,
+      "train_conditions": 55,
+      "validation_conditions": 6,
+      "test_conditions": 21,
+      "validation_observed_rows": 6,
+      "reordered_validation_observed_rows": 0,
+      "control_axis_matches_exactly": true,
+      "control_max_abs_archive_difference": null,
+      "models": {
+        "gears": {
+          "coefficient": 0.9642979134698022,
+          "status": "ok_positive",
+          "validation_rows": 6,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 146.64521143345146,
+          "denominator": 152.07459166408719
+        },
+        "scgpt": {
+          "coefficient": 0.83208581646325175,
+          "status": "ok_positive",
+          "validation_rows": 6,
+          "absent_validation_rows": 0,
+          "invalid_validation_rows": 0,
+          "reordered_rows": 0,
+          "numerator": 109.01282943830233,
+          "denominator": 131.01152222694662
+        }
+      }
+    }
+  ]
+}

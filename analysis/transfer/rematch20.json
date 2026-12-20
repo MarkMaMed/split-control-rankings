@@ -1,0 +1,6648 @@
+{
+  "summary": {
+    "three": {
+      "product": {
+        "lower": 78,
+        "higher": 7,
+        "equal": 15,
+        "matched_direction": 62,
+        "separated": 62,
+        "signed_loss_tradeoff": 2,
+        "largest_abs_difference_from_fresh": 0.03501543216407299
+      },
+      "distinct": {
+        "lower": 78,
+        "higher": 7,
+        "equal": 15,
+        "matched_direction": 62,
+        "separated": 62,
+        "signed_loss_tradeoff": 2,
+        "largest_abs_difference_from_fresh": 0.03463348428894719
+      },
+      "largest_collision_effect": 0.00040204814518307597
+    },
+    "four": {
+      "product": {
+        "lower": 78,
+        "higher": 7,
+        "equal": 15,
+        "matched_direction": 67,
+        "separated": 67,
+        "signed_loss_tradeoff": 2,
+        "largest_abs_difference_from_fresh": 0.042590344874042785
+      },
+      "distinct": {
+        "lower": 78,
+        "higher": 7,
+        "equal": 15,
+        "matched_direction": 67,
+        "separated": 67,
+        "signed_loss_tradeoff": 2,
+        "largest_abs_difference_from_fresh": 0.04209542816327527
+      },
+      "largest_collision_effect": 0.0004949167107675123
+    }
+  },
+  "rows": [
+    {
+      "tag": "hepg2_0",
+      "m": 2488,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 2488,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 1658,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0048828125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00010591530587791565,
+      "direction": 0,
+      "product": {
+        "count": [
+          8727552,
+          0,
+          1065014272
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.008128166198730469,
+        "loss": 0.00017631174843700685
+      },
+      "distinct": {
+        "count": [
+          8710506,
+          0,
+          1061887638
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.008136111620234643,
+        "loss": 0.00017648409618718967
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 1658,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0087890625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00022202029442122895,
+      "direction": 0,
+      "product": {
+        "count": [
+          8494456832,
+          0,
+          1083798602752,
+          7218568192
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.014290913008153439,
+        "loss": 0.00036271898358448176
+      },
+      "distinct": {
+        "count": [
+          8455490117,
+          0,
+          1077439097334,
+          7186117573
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.014309654921277337,
+        "loss": 0.0003631973080772521
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 1244,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0341796875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.000762613053250032,
+      "direction": 1,
+      "product": {
+        "count": [
+          44134954,
+          362910,
+          1029243960
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.041441865265369415,
+        "loss": 0.0009062736633841199
+      },
+      "distinct": {
+        "count": [
+          44048640,
+          362363,
+          1026187141
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.04148242106423827,
+        "loss": 0.0009071638339196266
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 1244,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0693359375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0018310875080205873,
+      "direction": 1,
+      "product": {
+        "count": [
+          40752116599,
+          260322819,
+          1014627065744,
+          43872122614
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.07720205943041947,
+        "loss": 0.0020002317329284353
+      },
+      "distinct": {
+        "count": [
+          40573246188,
+          259217668,
+          1008585624871,
+          43662616297
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.07729994662301243,
+        "loss": 0.0020027093865092023
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 622,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.171875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004194748833204324,
+      "direction": 1,
+      "product": {
+        "count": [
+          154864122,
+          31795286,
+          887082416
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.17384012043476105,
+        "loss": 0.004413858126563513
+      },
+      "distinct": {
+        "count": [
+          154545762,
+          31748681,
+          884303701
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.1740096823855506,
+        "loss": 0.004418479015389562
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 622,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2646484375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.007167783374954956,
+      "direction": 1,
+      "product": {
+        "count": [
+          127571906712,
+          23212592162,
+          796281033734,
+          152446095168
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.27578661869665666,
+        "loss": 0.007554199068177285
+      },
+      "distinct": {
+        "count": [
+          127002839224,
+          23118725905,
+          791295231635,
+          151663908260
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.27608709219908323,
+        "loss": 0.0075623533938207685
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 311,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.318359375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.009238328274748565,
+      "direction": 1,
+      "product": {
+        "count": [
+          220295757,
+          116334289,
+          737111778
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.31351116113364697,
+        "loss": 0.00915320354961882
+      },
+      "distinct": {
+        "count": [
+          219789693,
+          116165445,
+          734643006
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.31380134542807503,
+        "loss": 0.009162981806675257
+      }
+    },
+    {
+      "tag": "hepg2_0",
+      "m": 311,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.439453125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.013000831375885313,
+      "direction": 1,
+      "product": {
+        "count": [
+          173404917970,
+          85912427344,
+          629975273748,
+          210219008714
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.4270408262782439,
+        "loss": 0.012495420381621748
+      },
+      "distinct": {
+        "count": [
+          172574573909,
+          85570610515,
+          625843195047,
+          209092325553
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.4274501487671408,
+        "loss": 0.012508246919278201
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 2488,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 2488,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 1658,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0009765625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 2.774747453324338e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          1249967,
+          18339,
+          1072473518
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.001181202009320259,
+        "loss": 3.366754306676335e-05
+      },
+      "distinct": {
+        "count": [
+          1247525,
+          18320,
+          1069332299
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0011823717490023755,
+        "loss": 3.370097964538602e-05
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 1658,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0029296875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 9.356097833987148e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          1261516677,
+          17874492,
+          1096960382466,
+          1271854141
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.002320344092368032,
+        "loss": 7.214057083684944e-05
+      },
+      "distinct": {
+        "count": [
+          1256044993,
+          17819349,
+          1090540835678,
+          1266005004
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0023235881251276735,
+        "loss": 7.224070806561097e-05
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 1244,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0087890625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0002497272707991904,
+      "direction": 0,
+      "product": {
+        "count": [
+          15458394,
+          2304262,
+          1055979168
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.016542762517929077,
+        "loss": 0.00048329996311217207
+      },
+      "distinct": {
+        "count": [
+          15427920,
+          2301797,
+          1052868427
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.01656057139587197,
+        "loss": 0.0004838306905831263
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 1244,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0263671875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0008420488050588433,
+      "direction": 1,
+      "product": {
+        "count": [
+          15179723989,
+          2211644290,
+          1067720533093,
+          14399726404
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.02891383217775001,
+        "loss": 0.0009031627835206227
+      },
+      "distinct": {
+        "count": [
+          15112030098,
+          2204694201,
+          1061430478365,
+          14333502360
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.02895506847164142,
+        "loss": 0.0009044552816404564
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 622,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1298828125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0039499503878998605,
+      "direction": 1,
+      "product": {
+        "count": [
+          106210603,
+          42447722,
+          925083499
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.13844885397702456,
+        "loss": 0.004178138697295157
+      },
+      "distinct": {
+        "count": [
+          105983019,
+          42390230,
+          922224895
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.13858911472202218,
+        "loss": 0.004182509538510113
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 622,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.193359375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.006134346885630906,
+      "direction": 1,
+      "product": {
+        "count": [
+          95834216201,
+          35699278731,
+          891254914381,
+          76723218463
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.18940837744139571,
+        "loss": 0.005951063081810491
+      },
+      "distinct": {
+        "count": [
+          95351129997,
+          35565281431,
+          885795697847,
+          76368595749
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.18963376283588207,
+        "loss": 0.00595834492935314
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 311,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.30078125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.009300688071874109,
+      "direction": 1,
+      "product": {
+        "count": [
+          216052903,
+          132067971,
+          725620950
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3242128286510706,
+        "loss": 0.009972192141664653
+      },
+      "distinct": {
+        "count": [
+          215551331,
+          131880798,
+          723166015
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.32452151252748673,
+        "loss": 0.009982114581456385
+      }
+    },
+    {
+      "tag": "hepg2_1",
+      "m": 311,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3857421875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.012293813209824258,
+      "direction": 1,
+      "product": {
+        "count": [
+          189349043490,
+          109963417004,
+          664515984779,
+          135683182503
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3956262326000797,
+        "loss": 0.012511170375988187
+      },
+      "distinct": {
+        "count": [
+          188310823336,
+          109520234569,
+          660182431620,
+          135067215499
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.39603505158797503,
+        "loss": 0.0125247755909142
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 2488,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 2488,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 1658,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0126953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0002493782496028277,
+      "direction": 0,
+      "product": {
+        "count": [
+          3905814,
+          14091429,
+          1055744581
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0167612386867404,
+        "loss": 0.00033225442510465887
+      },
+      "distinct": {
+        "count": [
+          3901271,
+          14062801,
+          1052634072
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.01677947239183708,
+        "loss": 0.000332619045446402
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 1658,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.03515625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0007113105585155914,
+      "direction": 1,
+      "product": {
+        "count": [
+          3174488979,
+          11914714613,
+          1051301851614,
+          33120572570
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.043846535992997815,
+        "loss": 0.0008901506908691679
+      },
+      "distinct": {
+        "count": [
+          3163467075,
+          11864486495,
+          1045097745409,
+          32955006045
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0438969962551361,
+        "loss": 0.0008911709740582125
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 1244,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0615234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0012274807675469416,
+      "direction": 1,
+      "product": {
+        "count": [
+          22396240,
+          58800215,
+          992545369
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.07562009152024984,
+        "loss": 0.0015046966700946584
+      },
+      "distinct": {
+        "count": [
+          22368588,
+          58676523,
+          989553033
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.07570077666788855,
+        "loss": 0.0015063190127999615
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 1244,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.123046875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002498898078539958,
+      "direction": 1,
+      "product": {
+        "count": [
+          18252999212,
+          48878475326,
+          946150909690,
+          86229243548
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.1394807605593087,
+        "loss": 0.0028241406607715847
+      },
+      "distinct": {
+        "count": [
+          18188442654,
+          48664350508,
+          940438907920,
+          85789003942
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.13964366620180035,
+        "loss": 0.002827431470007082
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 622,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2490234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004965932371814145,
+      "direction": 1,
+      "product": {
+        "count": [
+          86590976,
+          190794591,
+          796356257
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.2583354404196143,
+        "loss": 0.005152411217898787
+      },
+      "distinct": {
+        "count": [
+          86472965,
+          190369817,
+          793755362
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.25858701843592957,
+        "loss": 0.005157490385618329
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 622,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.361328125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.007307260280742004,
+      "direction": 1,
+      "product": {
+        "count": [
+          69876407393,
+          154099712204,
+          702889333300,
+          172646174879
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.36072587543094414,
+        "loss": 0.007285391730732662
+      },
+      "distinct": {
+        "count": [
+          69618192326,
+          153356686647,
+          698361954024,
+          171743872027
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.36110668607157737,
+        "loss": 0.007293107175028209
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 311,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0048828125,
+      "independent": 0.4140625,
+      "paired_ref_loss": 9.543360975912722e-05,
+      "independent_ref_loss": 0.008274145420793043,
+      "direction": 1,
+      "product": {
+        "count": [
+          139308346,
+          302319110,
+          632114368
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.41129761934280396,
+        "loss": 0.00820491436556824
+      },
+      "distinct": {
+        "count": [
+          139097167,
+          301615990,
+          629884987
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.41165133665690345,
+        "loss": 0.008212063018996749
+      }
+    },
+    {
+      "tag": "hepg2_2",
+      "m": 311,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0048828125,
+      "independent": 0.5146484375,
+      "paired_ref_loss": 9.543360975912722e-05,
+      "independent_ref_loss": 0.010386123845107223,
+      "direction": 1,
+      "product": {
+        "count": [
+          112495770340,
+          244052786655,
+          541654125376,
+          201308945405
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5073684427770786,
+        "loss": 0.010226654367545987
+      },
+      "distinct": {
+        "count": [
+          112063431526,
+          242759339566,
+          537986904248,
+          200271029684
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5078250839345044,
+        "loss": 0.01023596864854768
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 2488,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 2488,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 1658,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 5.373524547546663e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          1456695,
+          23668,
+          1072261461
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0013786954805254936,
+        "loss": 3.810561965754079e-05
+      },
+      "distinct": {
+        "count": [
+          1453849,
+          23644,
+          1069120651
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0013800631061060553,
+        "loss": 3.81435809960662e-05
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 1658,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0003863198854957674,
+      "direction": 0,
+      "product": {
+        "count": [
+          1359471550,
+          18730950,
+          1080424471828,
+          17708953448
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.017359667206619633,
+        "loss": 0.0004264231808920701
+      },
+      "distinct": {
+        "count": [
+          1354035316,
+          18669410,
+          1074085586646,
+          17622413652
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.017377599193449278,
+        "loss": 0.0004268672167377941
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 1244,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0185546875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0005182084943089048,
+      "direction": 0,
+      "product": {
+        "count": [
+          18099129,
+          2641657,
+          1053001038
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.019316362217068672,
+        "loss": 0.0005508984375870553
+      },
+      "distinct": {
+        "count": [
+          18063463,
+          2638849,
+          1049895832
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.019337145422886115,
+        "loss": 0.0005515066265811548
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 1244,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.07421875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0018598567920178537,
+      "direction": 1,
+      "product": {
+        "count": [
+          15382907159,
+          2170274322,
+          1010448606566,
+          71509839729
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.08100234591438493,
+        "loss": 0.0020369568332560387
+      },
+      "distinct": {
+        "count": [
+          15319495424,
+          2163132557,
+          1004441385554,
+          71156691489
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.08109128544909572,
+        "loss": 0.002039254172134405
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 622,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.146484375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004400879200674644,
+      "direction": 1,
+      "product": {
+        "count": [
+          110376902,
+          47652487,
+          915712435
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.14717633742839098,
+        "loss": 0.00440018245896061
+      },
+      "distinct": {
+        "count": [
+          110141426,
+          47591614,
+          912865104
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.14733169572914928,
+        "loss": 0.004405037719976429
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 622,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.259765625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.006837193675694688,
+      "direction": 1,
+      "product": {
+        "count": [
+          85476897415,
+          34646143160,
+          802144694071,
+          177243893130
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.2704536506871591,
+        "loss": 0.007176426866834001
+      },
+      "distinct": {
+        "count": [
+          85101015579,
+          34516860450,
+          797140290021,
+          176322538974
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.27073976664559485,
+        "loss": 0.007184493239958388
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 311,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.310546875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.009547980128555528,
+      "direction": 1,
+      "product": {
+        "count": [
+          199026649,
+          124755718,
+          749959457
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.30154582764953375,
+        "loss": 0.009215196152220518
+      },
+      "distinct": {
+        "count": [
+          198561650,
+          124583704,
+          747452790
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.3018362733122766,
+        "loss": 0.009224614605274632
+      }
+    },
+    {
+      "tag": "hepg2_3",
+      "m": 311,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.4384765625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.01207725684770226,
+      "direction": 1,
+      "product": {
+        "count": [
+          153376506396,
+          91611607186,
+          631308875015,
+          223214639179
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.42582792299162975,
+        "loss": 0.011727700475265612
+      },
+      "distinct": {
+        "count": [
+          152660150716,
+          91257033530,
+          627164971862,
+          221998548916
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.42624092715255657,
+        "loss": 0.011740113898202167
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 2488,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 2488,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 1658,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.068359375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.000978576936430033,
+      "direction": 1,
+      "product": {
+        "count": [
+          62931852,
+          2502291,
+          1008307681
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.06094029452651739,
+        "loss": 0.0008683536822329941
+      },
+      "distinct": {
+        "count": [
+          62807912,
+          2498553,
+          1005291679
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.06099997965249604,
+        "loss": 0.0008692194212609509
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 1658,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1005859375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.001790794550004175,
+      "direction": 1,
+      "product": {
+        "count": [
+          59085281498,
+          2104561284,
+          1000634645945,
+          37687139049
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.08992809110259259,
+        "loss": 0.0016148324809919193
+      },
+      "distinct": {
+        "count": [
+          58790365688,
+          2096612570,
+          994664823581,
+          37528903185
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.09003532949640636,
+        "loss": 0.0016169485685720414
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 1244,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1455078125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002203129323664753,
+      "direction": 1,
+      "product": {
+        "count": [
+          126486914,
+          19669735,
+          927585175
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.1361189866438508,
+        "loss": 0.0021269005664683264
+      },
+      "distinct": {
+        "count": [
+          126229682,
+          19639610,
+          924728852
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.13625027543481338,
+        "loss": 0.0021290660305735344
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 1244,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2197265625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00420672910675037,
+      "direction": 1,
+      "product": {
+        "count": [
+          111067728771,
+          15826272106,
+          877477217846,
+          95140409053
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.20193911944261345,
+        "loss": 0.0038694817030160812
+      },
+      "distinct": {
+        "count": [
+          110524643074,
+          15765480890,
+          872093680323,
+          94696900737
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.202168992358298,
+        "loss": 0.0038741177674452222
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 622,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.349609375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.006464557131721837,
+      "direction": 1,
+      "product": {
+        "count": [
+          233398602,
+          118773467,
+          721569755
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.32798579800873995,
+        "loss": 0.0060743903578223245
+      },
+      "distinct": {
+        "count": [
+          232863056,
+          118596722,
+          719138366
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.3282835674334963,
+        "loss": 0.006080752085938336
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 622,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.474609375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.009906903281669054,
+      "direction": 1,
+      "product": {
+        "count": [
+          183481152829,
+          85799336895,
+          614165561474,
+          216065576578
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.44141967582800135,
+        "loss": 0.009199827650178774
+      },
+      "distinct": {
+        "count": [
+          182601998916,
+          85449536878,
+          610122752187,
+          214906417043
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.44183192569152163,
+        "loss": 0.009208454858523356
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 311,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.4775390625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.009710096754656745,
+      "direction": 1,
+      "product": {
+        "count": [
+          263256883,
+          218052821,
+          592432120
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.4482545927166939,
+        "loss": 0.009043106437192406
+      },
+      "distinct": {
+        "count": [
+          262602607,
+          217728360,
+          590267177
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.44865664086187695,
+        "loss": 0.009052804312109359
+      }
+    },
+    {
+      "tag": "hepg2_4",
+      "m": 311,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.00390625,
+      "independent": 0.607421875,
+      "paired_ref_loss": 9.400796726733818e-05,
+      "independent_ref_loss": 0.013292947576079652,
+      "direction": 1,
+      "product": {
+        "count": [
+          203226951002,
+          161185186573,
+          478472792668,
+          256626697533
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5648315301259572,
+        "loss": 0.012252557498460577
+      },
+      "distinct": {
+        "count": [
+          202217482808,
+          160533122432,
+          475133273947,
+          255196825837
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5653264468367247,
+        "loss": 0.01226381202643647
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 6006,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          688128,
+          0,
+          1073053696
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.000640869140625,
+        "loss": 2.9599990871769657e-06
+      },
+      "distinct": {
+        "count": [
+          686784,
+          0,
+          1069911360
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0006414956011729922,
+        "loss": 2.9628925369200515e-06
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 6006,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          704643072,
+          0,
+          1098806984704,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.000640869140625,
+        "loss": 2.9599990871769657e-06
+      },
+      "distinct": {
+        "count": [
+          701206464,
+          0,
+          1092379498560,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0006414956011729922,
+        "loss": 2.9628925369200515e-06
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 4004,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.22265625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0010283882542877687,
+      "direction": 1,
+      "product": {
+        "count": [
+          229865472,
+          0,
+          843876352
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.2140789031982422,
+        "loss": 0.0009887718379334985
+      },
+      "distinct": {
+        "count": [
+          229416516,
+          0,
+          841181628
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.21428816898826974,
+        "loss": 0.0009897383793195528
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 4004,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.22265625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0010283882542877687,
+      "direction": 1,
+      "product": {
+        "count": [
+          235382243328,
+          0,
+          864129384448,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.2140789031982422,
+        "loss": 0.0009887718379334985
+      },
+      "distinct": {
+        "count": [
+          234234262836,
+          0,
+          858846442188,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.21428816898826974,
+        "loss": 0.0009897383793195528
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 3003,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3291015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0015200300074341142,
+      "direction": 1,
+      "product": {
+        "count": [
+          336299008,
+          0,
+          737442816
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3132028579711914,
+        "loss": 0.001446598244365175
+      },
+      "distinct": {
+        "count": [
+          335642174,
+          0,
+          734955970
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.31350901912267837,
+        "loss": 0.0014480123188953464
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 3003,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3291015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0015200300074341142,
+      "direction": 1,
+      "product": {
+        "count": [
+          344370184192,
+          0,
+          755141443584,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3132028579711914,
+        "loss": 0.001446598244365175
+      },
+      "distinct": {
+        "count": [
+          342690659654,
+          0,
+          750390045370,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.31350901912267837,
+        "loss": 0.0014480123188953464
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 1501,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0576171875,
+      "independent": 0.4833984375,
+      "paired_ref_loss": 0.0002661180131709577,
+      "independent_ref_loss": 0.0022326850257563396,
+      "direction": 1,
+      "product": {
+        "count": [
+          481438959,
+          8627,
+          592294238
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.448383005335927,
+        "loss": 0.002071270834515279
+      },
+      "distinct": {
+        "count": [
+          480438590,
+          8336,
+          590151218
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.4487649532110528,
+        "loss": 0.002073025292724937
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 1501,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0576171875,
+      "independent": 0.4833984375,
+      "paired_ref_loss": 0.0002661180131709577,
+      "independent_ref_loss": 0.0022326850257563396,
+      "direction": 1,
+      "product": {
+        "count": [
+          492992900970,
+          8829194,
+          606508858489,
+          1039123
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.4483834066259078,
+        "loss": 0.002071313473296334
+      },
+      "distinct": {
+        "count": [
+          490527254864,
+          8506591,
+          602543958235,
+          985334
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.4487653514826516,
+        "loss": 0.0020730660387920136
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 750,
+      "roster": "three",
+      "reference": 2,
+      "expected": 0,
+      "paired": 0.732421875,
+      "independent": 0.525390625,
+      "paired_ref_loss": 0.003382856099630818,
+      "independent_ref_loss": 0.0026165523517501,
+      "direction": -1,
+      "product": {
+        "count": [
+          554254061,
+          10563390,
+          508924373
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5260272426530719,
+        "loss": 0.002812221675709868
+      },
+      "distinct": {
+        "count": [
+          552433839,
+          10522808,
+          507641497
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.5258337595249931,
+        "loss": 0.002810977272894779
+      }
+    },
+    {
+      "tag": "jurkat_0",
+      "m": 750,
+      "roster": "four",
+      "reference": 2,
+      "expected": 0,
+      "paired": 0.732421875,
+      "independent": 0.5263671875,
+      "paired_ref_loss": 0.003382856099630818,
+      "independent_ref_loss": 0.0027480274553461984,
+      "direction": -1,
+      "product": {
+        "count": [
+          565800587597,
+          10733301703,
+          519691863796,
+          3285874680
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5273430033230397,
+        "loss": 0.002944853918540703
+      },
+      "distinct": {
+        "count": [
+          562289629933,
+          10661045450,
+          516858362175,
+          3271667466
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.527154436264931,
+        "loss": 0.002943844402404381
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 6006,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 6006,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 4004,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          1024,
+          0,
+          1073740800
+        ],
+        "denominator": 1073741824,
+        "displacement": 9.5367431640625e-07,
+        "loss": 1.9243711736917043e-08
+      },
+      "distinct": {
+        "count": [
+          1022,
+          0,
+          1070597122
+        ],
+        "denominator": 1070598144,
+        "displacement": 9.546065493637457e-07,
+        "loss": 1.9262522794333385e-08
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 4004,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          1048576,
+          0,
+          1099510579200,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 9.5367431640625e-07,
+        "loss": 1.9243711736917043e-08
+      },
+      "distinct": {
+        "count": [
+          1043462,
+          0,
+          1093079661562,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 9.546065493637457e-07,
+        "loss": 1.9262522794333385e-08
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 3003,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.00390625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 7.882224327441221e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          1873456,
+          22148,
+          1071846220
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0017654187977313995,
+        "loss": 3.5768827492444474e-05
+      },
+      "distinct": {
+        "count": [
+          1869796,
+          22124,
+          1068706224
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.001767161666217154,
+        "loss": 3.580426476120164e-05
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 3003,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.00390625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 7.882224327441221e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          1918418944,
+          22679552,
+          1097570529280,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0017654187977313995,
+        "loss": 3.5768827492444474e-05
+      },
+      "distinct": {
+        "count": [
+          1909061716,
+          22588604,
+          1091149054704,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.001767161666217154,
+        "loss": 3.580426476120164e-05
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 1501,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0830078125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0018469906246226118,
+      "direction": 1,
+      "product": {
+        "count": [
+          71533952,
+          26064379,
+          976143493
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.09089552890509367,
+        "loss": 0.0020051684325358985
+      },
+      "distinct": {
+        "count": [
+          71383910,
+          26031036,
+          973183198
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.09099114036947187,
+        "loss": 0.0020073805088225653
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 1501,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0830078125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0018469906246226118,
+      "direction": 1,
+      "product": {
+        "count": [
+          73228236446,
+          26674534055,
+          999506879715,
+          101977560
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.09095378851361602,
+        "loss": 0.0020088360141166882
+      },
+      "distinct": {
+        "count": [
+          72860509962,
+          26562332099,
+          993556316439,
+          101546524
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0910494423033611,
+        "loss": 0.002011052812877569
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 750,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.275390625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.006417057926052822,
+      "direction": 1,
+      "product": {
+        "count": [
+          181692600,
+          130347927,
+          761701297
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.29061038699001074,
+        "loss": 0.006719418465160586
+      },
+      "distinct": {
+        "count": [
+          181257700,
+          130167970,
+          759172474
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.29088941704722404,
+        "loss": 0.006726376128984977
+      }
+    },
+    {
+      "tag": "jurkat_1",
+      "m": 750,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.27734375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.006531419534016632,
+      "direction": 1,
+      "product": {
+        "count": [
+          185490622921,
+          132940200969,
+          778851754020,
+          2229049866
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.29163845625225804,
+        "loss": 0.0067933543120382005
+      },
+      "distinct": {
+        "count": [
+          184503643131,
+          132366698352,
+          773991364231,
+          2218999310
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.29191745799409563,
+        "loss": 0.006800375752026741
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 6006,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 6006,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 4004,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 2.8955101575258834e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          3246080,
+          0,
+          1070495744
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0030231475830078125,
+        "loss": 4.48181992156106e-05
+      },
+      "distinct": {
+        "count": [
+          3239740,
+          0,
+          1067358404
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0030261027614858493,
+        "loss": 4.4862009772028596e-05
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 4004,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 2.8955101575258834e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          3323985920,
+          0,
+          1096187641856,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0030231475830078125,
+        "loss": 4.48181992156106e-05
+      },
+      "distinct": {
+        "count": [
+          3307774540,
+          0,
+          1089772930484,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0030261027614858493,
+        "loss": 4.4862009772028596e-05
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 3003,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0302734375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00044880407441651193,
+      "direction": 1,
+      "product": {
+        "count": [
+          26134528,
+          0,
+          1047607296
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.024339675903320312,
+        "loss": 0.000360835987501834
+      },
+      "distinct": {
+        "count": [
+          26083484,
+          0,
+          1044514660
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.02436346835288372,
+        "loss": 0.00036118871085227567
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 3003,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0302734375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00044880407441651193,
+      "direction": 1,
+      "product": {
+        "count": [
+          26761756672,
+          0,
+          1072749871104,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.024339675903320312,
+        "loss": 0.000360835987501834
+      },
+      "distinct": {
+        "count": [
+          26631237164,
+          0,
+          1066449467860,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.02436346835288372,
+        "loss": 0.00036118871085227567
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 1501,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.140625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002084767313418636,
+      "direction": 1,
+      "product": {
+        "count": [
+          156940960,
+          291229,
+          916509635
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.14643388707190752,
+        "loss": 0.002178109788767261
+      },
+      "distinct": {
+        "count": [
+          156634238,
+          290295,
+          913673611
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.14657650387258658,
+        "loss": 0.0021802220603675546
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 1501,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.140625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002084767313418636,
+      "direction": 1,
+      "product": {
+        "count": [
+          160680099469,
+          297577953,
+          938454705195,
+          79245159
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.1464804177712722,
+        "loss": 0.0021810449954339033
+      },
+      "distinct": {
+        "count": [
+          159896167837,
+          295754965,
+          932809928087,
+          78854135
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.14662300432197373,
+        "loss": 0.0021831589122232784
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 750,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.291015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004964713096710134,
+      "direction": 1,
+      "product": {
+        "count": [
+          307610349,
+          23166908,
+          742964567
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3080603266134858,
+        "loss": 0.005141789971304252
+      },
+      "distinct": {
+        "count": [
+          306991987,
+          23115163,
+          740490994
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.30833898961065265,
+        "loss": 0.005146321349446049
+      }
+    },
+    {
+      "tag": "jurkat_2",
+      "m": 750,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2919921875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.005045077883340201,
+      "direction": 1,
+      "product": {
+        "count": [
+          313538611461,
+          23447584022,
+          758416472009,
+          4108960284
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.31022423697049817,
+        "loss": 0.005284429815883035
+      },
+      "distinct": {
+        "count": [
+          311987738774,
+          23326509943,
+          753674580626,
+          4091875681
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.3105041767163459,
+        "loss": 0.005289170944731032
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 6006,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 6006,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 4004,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.123046875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0008210946947525981,
+      "direction": 1,
+      "product": {
+        "count": [
+          132131840,
+          0,
+          941609984
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.12305736541748047,
+        "loss": 0.0008211646975555051
+      },
+      "distinct": {
+        "count": [
+          131873770,
+          0,
+          938724374
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.12317765609726294,
+        "loss": 0.0008219674000946601
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 4004,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.123046875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0008210946947525981,
+      "direction": 1,
+      "product": {
+        "count": [
+          135303004160,
+          0,
+          964208623616,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.12305736541748047,
+        "loss": 0.0008211646975555051
+      },
+      "distinct": {
+        "count": [
+          134643119170,
+          0,
+          958437585854,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.12317765609726294,
+        "loss": 0.0008219674000946601
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 3003,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2412109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0016096062666975533,
+      "direction": 1,
+      "product": {
+        "count": [
+          243117054,
+          12,
+          830624758
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.22642041184008121,
+        "loss": 0.001510909073121304
+      },
+      "distinct": {
+        "count": [
+          242642216,
+          10,
+          827955918
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.22664173981605562,
+        "loss": 0.001512385945317037
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 3003,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2412109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0016096062666975533,
+      "direction": 1,
+      "product": {
+        "count": [
+          248951863296,
+          12288,
+          850559752192,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.22642041184008121,
+        "loss": 0.001510909073121304
+      },
+      "distinct": {
+        "count": [
+          247737702536,
+          10210,
+          845342992278,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.22664173981605562,
+        "loss": 0.001512385945317037
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 1501,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.01953125,
+      "independent": 0.396484375,
+      "paired_ref_loss": 0.00013033249123057112,
+      "independent_ref_loss": 0.0027038553862311554,
+      "direction": 1,
+      "product": {
+        "count": [
+          415055451,
+          661731,
+          658024642
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.38716679625213146,
+        "loss": 0.002601907737880284
+      },
+      "distinct": {
+        "count": [
+          414226364,
+          655282,
+          655716498
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.3875232255213026,
+        "loss": 0.002604160828859771
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 1501,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.01953125,
+      "independent": 0.396484375,
+      "paired_ref_loss": 0.00013033249123057112,
+      "independent_ref_loss": 0.0027038553862311554,
+      "direction": 1,
+      "product": {
+        "count": [
+          424989928965,
+          676325681,
+          673793518483,
+          51854647
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3871883648507719,
+        "loss": 0.0026037057311867084
+      },
+      "distinct": {
+        "count": [
+          422898661712,
+          667810660,
+          669463330725,
+          50901927
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.38754446250123764,
+        "loss": 0.002605936614433135
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 750,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.412109375,
+      "independent": 0.5,
+      "paired_ref_loss": 0.0027500155649650506,
+      "independent_ref_loss": 0.0039756757322588,
+      "direction": 0,
+      "product": {
+        "count": [
+          508889649,
+          33778202,
+          531073973
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5053988201543689,
+        "loss": 0.0043084312554774245
+      },
+      "distinct": {
+        "count": [
+          507518002,
+          33677896,
+          529402246
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.5055079733073029,
+        "loss": 0.004309120431798739
+      }
+    },
+    {
+      "tag": "jurkat_3",
+      "m": 750,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.412109375,
+      "independent": 0.5009765625,
+      "paired_ref_loss": 0.0027500155649650506,
+      "independent_ref_loss": 0.004127996146807691,
+      "direction": 0,
+      "product": {
+        "count": [
+          519195294404,
+          34227664034,
+          542270366884,
+          3818302454
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.50680797439054,
+        "loss": 0.004432421534189746
+      },
+      "distinct": {
+        "count": [
+          516281075525,
+          34026579401,
+          538975075502,
+          3797974596
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.506921059877124,
+        "loss": 0.004433217597339105
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 6006,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 6006,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 4004,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0751953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0006432113677092682,
+      "direction": 1,
+      "product": {
+        "count": [
+          82867095,
+          257,
+          990874472
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.07717623561620712,
+        "loss": 0.0006601602780561551
+      },
+      "distinct": {
+        "count": [
+          82705245,
+          252,
+          987892647
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.07725167231375285,
+        "loss": 0.0006608054822627117
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 4004,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0751953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0006432113677092682,
+      "direction": 1,
+      "product": {
+        "count": [
+          84855905280,
+          263168,
+          1014655459328,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.07717623561620712,
+        "loss": 0.0006601602780561551
+      },
+      "distinct": {
+        "count": [
+          84442055145,
+          257292,
+          1008638392587,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.07725167231375285,
+        "loss": 0.0006608054822627117
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 3003,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.166015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0014200770455918908,
+      "direction": 1,
+      "product": {
+        "count": [
+          190434536,
+          95793,
+          883211495
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.17744519654661417,
+        "loss": 0.0015194618310490193
+      },
+      "distinct": {
+        "count": [
+          190062516,
+          95194,
+          880440434
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.17761819508627885,
+        "loss": 0.0015209362441369915
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 3003,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.166015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0014200770455918908,
+      "direction": 1,
+      "product": {
+        "count": [
+          195004964864,
+          98092032,
+          904408570880,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.17744519654661417,
+        "loss": 0.0015194618310490193
+      },
+      "distinct": {
+        "count": [
+          194053828836,
+          97193074,
+          898929683114,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.17761819508627885,
+        "loss": 0.0015209362441369915
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 1501,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.001953125,
+      "independent": 0.353515625,
+      "paired_ref_loss": 1.6706788771669303e-05,
+      "independent_ref_loss": 0.0033603660723845828,
+      "direction": 1,
+      "product": {
+        "count": [
+          367345672,
+          24054900,
+          682341252
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.36452018842101097,
+        "loss": 0.003524273781802298
+      },
+      "distinct": {
+        "count": [
+          366605528,
+          23982515,
+          680010101
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.36483160856292307,
+        "loss": 0.003526904477110009
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 1501,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.001953125,
+      "independent": 0.353515625,
+      "paired_ref_loss": 1.6706788771669303e-05,
+      "independent_ref_loss": 0.0033603660723845828,
+      "direction": 1,
+      "product": {
+        "count": [
+          376157457471,
+          24629697635,
+          698713421992,
+          11050678
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3645238446406438,
+        "loss": 0.0035246560930196494
+      },
+      "distinct": {
+        "count": [
+          374299756217,
+          24483698380,
+          694286414696,
+          10835731
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.3648351750196194,
+        "loss": 0.0035272815744503304
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 750,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.20703125,
+      "independent": 0.53125,
+      "paired_ref_loss": 0.0017709196097969462,
+      "independent_ref_loss": 0.006881600452317311,
+      "direction": 1,
+      "product": {
+        "count": [
+          426322949,
+          142895759,
+          504523116
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5301262326538563,
+        "loss": 0.006947704257335867
+      },
+      "distinct": {
+        "count": [
+          425270640,
+          142612391,
+          502715113
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.530435284408638,
+        "loss": 0.006952634266288468
+      }
+    },
+    {
+      "tag": "jurkat_4",
+      "m": 750,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.20703125,
+      "independent": 0.53125,
+      "paired_ref_loss": 0.0017709196097969462,
+      "independent_ref_loss": 0.006919746892003705,
+      "direction": 1,
+      "product": {
+        "count": [
+          435905738034,
+          145932432196,
+          516034388048,
+          1639069498
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5306694581377087,
+        "loss": 0.00700410344103
+      },
+      "distinct": {
+        "count": [
+          433556198801,
+          145216287567,
+          512678537849,
+          1629680807
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5309783298775332,
+        "loss": 0.00700903175148222
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 5345,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 5345,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 3563,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0400390625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0002870904915425538,
+      "direction": 1,
+      "product": {
+        "count": [
+          44291418,
+          25790,
+          1029424616
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.04127361625432968,
+        "loss": 0.00029615393782767496
+      },
+      "distinct": {
+        "count": [
+          44204906,
+          25746,
+          1026367492
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.041313962898108625,
+        "loss": 0.00029644349275024964
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 3563,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0400390625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0002870904915425538,
+      "direction": 1,
+      "product": {
+        "count": [
+          45354412032,
+          26408960,
+          1054130806784,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.04127361625432968,
+        "loss": 0.00029615393782767496
+      },
+      "distinct": {
+        "count": [
+          45133209026,
+          26286666,
+          1047921209332,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.041313962898108625,
+        "loss": 0.00029644349275024964
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 2672,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1220703125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0009096523950075424,
+      "direction": 1,
+      "product": {
+        "count": [
+          126243822,
+          4319224,
+          943178778
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.12159631215035915,
+        "loss": 0.0009072775332611896
+      },
+      "distinct": {
+        "count": [
+          125994804,
+          4310987,
+          940292353
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.12171307388330388,
+        "loss": 0.0009081509853662164
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 2672,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1220703125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0009096523950075424,
+      "direction": 1,
+      "product": {
+        "count": [
+          129273673728,
+          4422885376,
+          965815068672,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.12159631215035915,
+        "loss": 0.0009072775332611896
+      },
+      "distinct": {
+        "count": [
+          128640694884,
+          4401517727,
+          960038492413,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.12171307388330388,
+        "loss": 0.0009081509853662164
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 1336,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.287109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00257429648294783,
+      "direction": 1,
+      "product": {
+        "count": [
+          265421972,
+          65432565,
+          742887287
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3081322992220521,
+        "loss": 0.0027456738806140015
+      },
+      "distinct": {
+        "count": [
+          264858766,
+          65325350,
+          740414028
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.30841088026395835,
+        "loss": 0.002748364800458669
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 1336,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.287109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00257429648294783,
+      "direction": 1,
+      "product": {
+        "count": [
+          271792099328,
+          67002946560,
+          760716581888,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3081322992220521,
+        "loss": 0.0027456738806140015
+      },
+      "distinct": {
+        "count": [
+          270420800086,
+          66697182350,
+          755962722588,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.30841088026395835,
+        "loss": 0.002748364800458669
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 668,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.49609375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.005095469862866963,
+      "direction": 1,
+      "product": {
+        "count": [
+          333520350,
+          184567645,
+          555653829
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.48250704538077116,
+        "loss": 0.0049724170101614375
+      },
+      "distinct": {
+        "count": [
+          332716504,
+          184278095,
+          553603545
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.4829025735729279,
+        "loss": 0.004977314835363348
+      }
+    },
+    {
+      "tag": "k562_0",
+      "m": 668,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.49609375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.005095469862866963,
+      "direction": 1,
+      "product": {
+        "count": [
+          341524838400,
+          188997268480,
+          568989520896,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.48250704538077116,
+        "loss": 0.0049724170101614375
+      },
+      "distinct": {
+        "count": [
+          339703550584,
+          188147934995,
+          565229219445,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.4829025735729279,
+        "loss": 0.004977314835363348
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 5345,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          642048,
+          0,
+          1073099776
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0005979537963867188,
+        "loss": 1.8324021274408525e-06
+      },
+      "distinct": {
+        "count": [
+          640794,
+          0,
+          1069957350
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0005985383064516236,
+        "loss": 1.8341933318665035e-06
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 5345,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          657457152,
+          0,
+          1098854170624,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0005979537963867188,
+        "loss": 1.8324021274408525e-06
+      },
+      "distinct": {
+        "count": [
+          654250674,
+          0,
+          1092426454350,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0005985383064516236,
+        "loss": 1.8341933318665035e-06
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 3563,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0006464083447462162,
+      "direction": 1,
+      "product": {
+        "count": [
+          247759421,
+          194748,
+          825787655
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.23092531505972147,
+        "loss": 0.0007095247838603698
+      },
+      "distinct": {
+        "count": [
+          247275359,
+          193584,
+          823129201
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.231150170011877,
+        "loss": 0.0007102081391356505
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 3563,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0006464083447462162,
+      "direction": 1,
+      "product": {
+        "count": [
+          253705647104,
+          199421952,
+          845606558720,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.23092531505972147,
+        "loss": 0.0007095247838603698
+      },
+      "distinct": {
+        "count": [
+          252468141539,
+          197649264,
+          840414914221,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.231150170011877,
+        "loss": 0.0007102081391356505
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 2672,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2939453125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0009409420226516655,
+      "direction": 1,
+      "product": {
+        "count": [
+          322946535,
+          4360634,
+          746434655
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.30482855532318354,
+        "loss": 0.0009758858161535717
+      },
+      "distinct": {
+        "count": [
+          322312417,
+          4347383,
+          743938344
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.3051189672153962,
+        "loss": 0.0009767711220753628
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 2672,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2939453125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0009409420226516655,
+      "direction": 1,
+      "product": {
+        "count": [
+          330697251840,
+          4465289216,
+          764349086720,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.30482855532318354,
+        "loss": 0.0009758858161535717
+      },
+      "distinct": {
+        "count": [
+          329080977757,
+          4438678043,
+          759561049224,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.3051189672153962,
+        "loss": 0.0009767711220753628
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 1336,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.4228515625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0018078496231852194,
+      "direction": 1,
+      "product": {
+        "count": [
+          405316520,
+          60583586,
+          607841718
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.43390328623354435,
+        "loss": 0.0019097583465638528
+      },
+      "distinct": {
+        "count": [
+          404470866,
+          60448703,
+          605678575
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.43426151222619713,
+        "loss": 0.0019112641689693342
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 1336,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.4228515625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0018078496231852194,
+      "direction": 1,
+      "product": {
+        "count": [
+          415044116480,
+          62037592064,
+          622429919232,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.43390328623354435,
+        "loss": 0.0019097583465638528
+      },
+      "distinct": {
+        "count": [
+          412964754186,
+          61718125763,
+          618397825075,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.43426151222619713,
+        "loss": 0.0019112641689693342
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 668,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0703125,
+      "independent": 0.53515625,
+      "paired_ref_loss": 0.00021546944824873872,
+      "independent_ref_loss": 0.002915042664873367,
+      "direction": 1,
+      "product": {
+        "count": [
+          423966027,
+          150124494,
+          499651303
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5346634620800614,
+        "loss": 0.0030758781715557316
+      },
+      "distinct": {
+        "count": [
+          422972950,
+          149839242,
+          497785952
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.5350394031693744,
+        "loss": 0.0030785117737854996
+      }
+    },
+    {
+      "tag": "k562_1",
+      "m": 668,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0703125,
+      "independent": 0.53515625,
+      "paired_ref_loss": 0.00021546944824873872,
+      "independent_ref_loss": 0.002915042664873367,
+      "direction": 1,
+      "product": {
+        "count": [
+          434140061827,
+          153726983704,
+          511642080091,
+          2502154
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5346642389531553,
+        "loss": 0.00307602923162565
+      },
+      "distinct": {
+        "count": [
+          431854249069,
+          152985376718,
+          508238619579,
+          2459658
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5350401692729166,
+        "loss": 0.003078661138666455
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 5345,
+      "roster": "three",
+      "reference": 0,
+      "expected": 0,
+      "paired": 0.0859375,
+      "independent": 0.4248046875,
+      "paired_ref_loss": 0.0002458747471650708,
+      "independent_ref_loss": 0.0012154035797364293,
+      "direction": 1,
+      "product": {
+        "count": [
+          635578368,
+          0,
+          438163456
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.40807151794433594,
+        "loss": 0.001167528509670752
+      },
+      "distinct": {
+        "count": [
+          633380412,
+          0,
+          437217732
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.40838640945747806,
+        "loss": 0.0011684294419899168
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 5345,
+      "roster": "four",
+      "reference": 0,
+      "expected": 0,
+      "paired": 0.0859375,
+      "independent": 0.4248046875,
+      "paired_ref_loss": 0.0002458747471650708,
+      "independent_ref_loss": 0.0012154035797364293,
+      "direction": 1,
+      "product": {
+        "count": [
+          650832248832,
+          0,
+          448679378944,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.40807151794433594,
+        "loss": 0.001167528509670752
+      },
+      "distinct": {
+        "count": [
+          646681400652,
+          0,
+          446399304372,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.40838640945747806,
+        "loss": 0.0011684294419899168
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 3563,
+      "roster": "three",
+      "reference": 0,
+      "expected": null,
+      "paired": 0.4052734375,
+      "independent": 0.5078125,
+      "paired_ref_loss": 0.0011595229553807316,
+      "independent_ref_loss": 0.0014528962332481456,
+      "direction": 0,
+      "product": {
+        "count": [
+          541840064,
+          8372,
+          531893388
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.49537211656570435,
+        "loss": 0.0014174036020967752
+      },
+      "distinct": {
+        "count": [
+          540159591,
+          8037,
+          530430516
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.49545999679969555,
+        "loss": 0.001417651300745913
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 3563,
+      "roster": "four",
+      "reference": 0,
+      "expected": null,
+      "paired": 0.4052734375,
+      "independent": 0.5078125,
+      "paired_ref_loss": 0.0011595229553807316,
+      "independent_ref_loss": 0.0014528962332481456,
+      "direction": 0,
+      "product": {
+        "count": [
+          554844225536,
+          8572928,
+          544658829312,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.49537211656570435,
+        "loss": 0.0014174036020967752
+      },
+      "distinct": {
+        "count": [
+          551502942411,
+          8205777,
+          541569556836,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.49545999679969555,
+        "loss": 0.001417651300745913
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 2672,
+      "roster": "three",
+      "reference": 0,
+      "expected": null,
+      "paired": 0.505859375,
+      "independent": 0.517578125,
+      "paired_ref_loss": 0.001447308170812576,
+      "independent_ref_loss": 0.001518561308027217,
+      "direction": 0,
+      "product": {
+        "count": [
+          535152432,
+          1709565,
+          536879827
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5016004592180252,
+        "loss": 0.0014556247896269855
+      },
+      "distinct": {
+        "count": [
+          533594048,
+          1699683,
+          535304413
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.501592590095131,
+        "loss": 0.0014555436195741278
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 2672,
+      "roster": "four",
+      "reference": 0,
+      "expected": null,
+      "paired": 0.505859375,
+      "independent": 0.517578125,
+      "paired_ref_loss": 0.001447308170812576,
+      "independent_ref_loss": 0.001518561308027217,
+      "direction": 0,
+      "product": {
+        "count": [
+          547996090368,
+          1750594560,
+          549764942848,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5016004592180252,
+        "loss": 0.0014556247896269855
+      },
+      "distinct": {
+        "count": [
+          544799523008,
+          1735376343,
+          546545805673,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.501592590095131,
+        "loss": 0.0014555436195741278
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 1336,
+      "roster": "three",
+      "reference": 0,
+      "expected": null,
+      "paired": 0.4248046875,
+      "independent": 0.5341796875,
+      "paired_ref_loss": 0.0012154035797364293,
+      "independent_ref_loss": 0.001981032227343008,
+      "direction": 0,
+      "product": {
+        "count": [
+          526449389,
+          31268254,
+          516024181
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5097057996317744,
+        "loss": 0.001833293884610258
+      },
+      "distinct": {
+        "count": [
+          524846460,
+          31183308,
+          514568376
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.5097633384277565,
+        "loss": 0.0018335378971792399
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 1336,
+      "roster": "four",
+      "reference": 0,
+      "expected": null,
+      "paired": 0.4248046875,
+      "independent": 0.5341796875,
+      "paired_ref_loss": 0.0012154035797364293,
+      "independent_ref_loss": 0.001981032227343008,
+      "direction": 0,
+      "product": {
+        "count": [
+          539083856236,
+          32018586864,
+          528408476628,
+          708048
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5097060889420391,
+        "loss": 0.001833331867191097
+      },
+      "distinct": {
+        "count": [
+          535867928830,
+          31838057040,
+          525374033084,
+          686070
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5097636191298114,
+        "loss": 0.0018335749317558755
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 668,
+      "roster": "three",
+      "reference": 0,
+      "expected": 0,
+      "paired": 0.119140625,
+      "independent": 0.494140625,
+      "paired_ref_loss": 0.00034087180856975723,
+      "independent_ref_loss": 0.0025958223577041287,
+      "direction": 1,
+      "product": {
+        "count": [
+          512996657,
+          104115490,
+          456629677
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.5222346326336265,
+        "loss": 0.0027427516456667482
+      },
+      "distinct": {
+        "count": [
+          511153481,
+          103914343,
+          455530320
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.5225533652709191,
+        "loss": 0.0027449105918322353
+      }
+    },
+    {
+      "tag": "k562_2",
+      "m": 668,
+      "roster": "four",
+      "reference": 0,
+      "expected": 0,
+      "paired": 0.119140625,
+      "independent": 0.494140625,
+      "paired_ref_loss": 0.00034087180856975723,
+      "independent_ref_loss": 0.002641460987857083,
+      "direction": 1,
+      "product": {
+        "count": [
+          525145973828,
+          106567823046,
+          467450984270,
+          346846632
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.5223825191460492,
+        "loss": 0.0027614354001749475
+      },
+      "distinct": {
+        "count": [
+          521726224252,
+          106050363480,
+          464959078577,
+          345038715
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5227010943894167,
+        "loss": 0.002763605774080761
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 5345,
+      "roster": "three",
+      "reference": 1,
+      "expected": 2,
+      "paired": 1.0,
+      "independent": 0.78125,
+      "paired_ref_loss": 0.003172071180514824,
+      "independent_ref_loss": 0.002478180609777206,
+      "direction": -1,
+      "product": {
+        "count": [
+          0,
+          229837824,
+          843904000
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.7859468460083008,
+        "loss": 0.0024930793396394533
+      },
+      "distinct": {
+        "count": [
+          0,
+          229388922,
+          841209222
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.7857376053885631,
+        "loss": 0.00249241561349979
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 5345,
+      "roster": "four",
+      "reference": 1,
+      "expected": 2,
+      "paired": 1.0,
+      "independent": 0.78125,
+      "paired_ref_loss": 0.003172071180514824,
+      "independent_ref_loss": 0.002478180609777206,
+      "direction": -1,
+      "product": {
+        "count": [
+          0,
+          235353931776,
+          864157696000,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.7859468460083008,
+        "loss": 0.0024930793396394533
+      },
+      "distinct": {
+        "count": [
+          0,
+          234206089362,
+          858874615662,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.7857376053885631,
+        "loss": 0.00249241561349979
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 3563,
+      "roster": "three",
+      "reference": 1,
+      "expected": 2,
+      "paired": 1.0,
+      "independent": 0.6064453125,
+      "paired_ref_loss": 0.003172071180514824,
+      "independent_ref_loss": 0.0020980526023485603,
+      "direction": -1,
+      "product": {
+        "count": [
+          58855349,
+          400892991,
+          613993484
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.6266393074765801,
+        "loss": 0.0022386906129232484
+      },
+      "distinct": {
+        "count": [
+          58739526,
+          400061947,
+          611796671
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.6263192223505294,
+        "loss": 0.002237916858967931
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 3563,
+      "roster": "four",
+      "reference": 1,
+      "expected": 2,
+      "paired": 1.0,
+      "independent": 0.6064453125,
+      "paired_ref_loss": 0.003172071180514824,
+      "independent_ref_loss": 0.0020980526023485603,
+      "direction": -1,
+      "product": {
+        "count": [
+          60267877376,
+          410514422784,
+          628729327616,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.6266393074765801,
+        "loss": 0.0022386906129232484
+      },
+      "distinct": {
+        "count": [
+          59973056046,
+          408463247887,
+          624644401091,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.6263192223505294,
+        "loss": 0.002237916858967931
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 2672,
+      "roster": "three",
+      "reference": 1,
+      "expected": 2,
+      "paired": 1.0,
+      "independent": 0.6318359375,
+      "paired_ref_loss": 0.003172071180514824,
+      "independent_ref_loss": 0.002464730750540069,
+      "direction": -1,
+      "product": {
+        "count": [
+          118066538,
+          383802372,
+          571872914
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.6425561867654324,
+        "loss": 0.0025416434347580053
+      },
+      "distinct": {
+        "count": [
+          117860437,
+          382953596,
+          569784111
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.6422994023049604,
+        "loss": 0.002541425747032563
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 2672,
+      "roster": "four",
+      "reference": 1,
+      "expected": 2,
+      "paired": 1.0,
+      "independent": 0.6318359375,
+      "paired_ref_loss": 0.003172071180514824,
+      "independent_ref_loss": 0.002464730750540069,
+      "direction": -1,
+      "product": {
+        "count": [
+          120900134912,
+          393013628928,
+          585597863936,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.6425561867654324,
+        "loss": 0.0025416434347580053
+      },
+      "distinct": {
+        "count": [
+          120335506177,
+          390995621516,
+          581749577331,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.6422994023049604,
+        "loss": 0.002541425747032563
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 1336,
+      "roster": "three",
+      "reference": 1,
+      "expected": 2,
+      "paired": 0.9990234375,
+      "independent": 0.6513671875,
+      "paired_ref_loss": 0.003168973454752602,
+      "independent_ref_loss": 0.0028754150738025067,
+      "direction": -1,
+      "product": {
+        "count": [
+          225316883,
+          358486213,
+          489938728
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.6661336971446872,
+        "loss": 0.0030737246061927153
+      },
+      "distinct": {
+        "count": [
+          224970638,
+          357591025,
+          488036481
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.6659894966154547,
+        "loss": 0.0030746075259616944
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 1336,
+      "roster": "four",
+      "reference": 1,
+      "expected": 2,
+      "paired": 0.9990234375,
+      "independent": 0.6513671875,
+      "paired_ref_loss": 0.003168973454752602,
+      "independent_ref_loss": 0.0028754150738025067,
+      "direction": -1,
+      "product": {
+        "count": [
+          230724488192,
+          367089882112,
+          501697257472,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.6661336971446872,
+        "loss": 0.0030737246061927153
+      },
+      "distinct": {
+        "count": [
+          229695021398,
+          365100436525,
+          498285247101,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.6659894966154547,
+        "loss": 0.0030746075259616944
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 668,
+      "roster": "three",
+      "reference": 1,
+      "expected": 2,
+      "paired": 0.8955078125,
+      "independent": 0.65234375,
+      "paired_ref_loss": 0.0028406145239571225,
+      "independent_ref_loss": 0.0031646500779384783,
+      "direction": -1,
+      "product": {
+        "count": [
+          298104723,
+          361450703,
+          414186398
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.6633728006854653,
+        "loss": 0.003375318015752348
+      },
+      "distinct": {
+        "count": [
+          297656618,
+          360427737,
+          412513789
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.6633398450950425,
+        "loss": 0.003377029536799255
+      }
+    },
+    {
+      "tag": "k562_3",
+      "m": 668,
+      "roster": "four",
+      "reference": 1,
+      "expected": 2,
+      "paired": 0.8955078125,
+      "independent": 0.65234375,
+      "paired_ref_loss": 0.0028406145239571225,
+      "independent_ref_loss": 0.0031646500779384783,
+      "direction": -1,
+      "product": {
+        "count": [
+          305259096864,
+          370125338633,
+          424126714247,
+          478032
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.6633729655213756,
+        "loss": 0.0033753508427720983
+      },
+      "distinct": {
+        "count": [
+          303907271103,
+          367996546375,
+          421176429281,
+          458265
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.6633400034566339,
+        "loss": 0.0033770611806504818
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 5345,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 2.49915155858837e-06,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          512000,
+          1073229824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.000476837158203125,
+        "loss": 6.101444234834887e-07
+      },
+      "distinct": {
+        "count": [
+          0,
+          511000,
+          1070087144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0004773032746823169,
+        "loss": 6.107408500949095e-07
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 5345,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 2.49915155858837e-06,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          524288000,
+          1098987339776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.000476837158203125,
+        "loss": 6.101444234834887e-07
+      },
+      "distinct": {
+        "count": [
+          0,
+          521731000,
+          1092558974024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0004773032746823169,
+        "loss": 6.107408500949095e-07
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 3563,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00033861635595988486,
+      "direction": 1,
+      "product": {
+        "count": [
+          5209275,
+          239209416,
+          829323133
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.2276326445862651,
+        "loss": 0.00032974090020199305
+      },
+      "distinct": {
+        "count": [
+          5198397,
+          238738784,
+          826660963
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.22785130197274095,
+        "loss": 0.0003300530802199075
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 3563,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00033861635595988486,
+      "direction": 1,
+      "product": {
+        "count": [
+          5334297600,
+          244950441984,
+          849226888192,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.2276326445862651,
+        "loss": 0.00032974090020199305
+      },
+      "distinct": {
+        "count": [
+          5307563337,
+          243752298464,
+          844020843223,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.22785130197274095,
+        "loss": 0.0003300530802199075
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 2672,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3212890625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.000666650346321038,
+      "direction": 1,
+      "product": {
+        "count": [
+          23084521,
+          315438560,
+          735218743
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3152741873636842,
+        "loss": 0.0005738909907298546
+      },
+      "distinct": {
+        "count": [
+          23037262,
+          314805262,
+          732755620
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.31556427207854376,
+        "loss": 0.0005744127298770482
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 2672,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3212890625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.000666650346321038,
+      "direction": 1,
+      "product": {
+        "count": [
+          23638549504,
+          323009085440,
+          752863992832,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3152741873636842,
+        "loss": 0.0005738909907298546
+      },
+      "distinct": {
+        "count": [
+          23521044502,
+          321416172502,
+          748143488020,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.31556427207854376,
+        "loss": 0.0005744127298770482
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 1336,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0048828125,
+      "independent": 0.46484375,
+      "paired_ref_loss": 6.2478788964709245e-06,
+      "independent_ref_loss": 0.0013769050833154976,
+      "direction": 1,
+      "product": {
+        "count": [
+          85190817,
+          405372951,
+          583178056
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.4568731114268303,
+        "loss": 0.0012137251772479777
+      },
+      "distinct": {
+        "count": [
+          85019393,
+          404503032,
+          581075719
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.4572419892033738,
+        "loss": 0.0012147748647919109
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 1336,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0048828125,
+      "independent": 0.46484375,
+      "paired_ref_loss": 6.2478788964709245e-06,
+      "independent_ref_loss": 0.0013769050833154976,
+      "direction": 1,
+      "product": {
+        "count": [
+          87235396608,
+          415101901824,
+          597174329344,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.4568731114268303,
+        "loss": 0.0012137251772479777
+      },
+      "distinct": {
+        "count": [
+          86804800253,
+          412997595672,
+          593278309099,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.4572419892033738,
+        "loss": 0.0012147748647919109
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 668,
+      "roster": "three",
+      "reference": 2,
+      "expected": null,
+      "paired": 0.5224609375,
+      "independent": 0.5751953125,
+      "paired_ref_loss": 0.0006685230419223889,
+      "independent_ref_loss": 0.0018898015680968332,
+      "direction": 0,
+      "product": {
+        "count": [
+          159236062,
+          458920250,
+          455585512
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.575702928006649,
+        "loss": 0.001912592797205825
+      },
+      "distinct": {
+        "count": [
+          158954771,
+          457524607,
+          454118766
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.5758270565430759,
+        "loss": 0.001914121233471413
+      }
+    },
+    {
+      "tag": "k562_4",
+      "m": 668,
+      "roster": "four",
+      "reference": 2,
+      "expected": null,
+      "paired": 0.5224609375,
+      "independent": 0.5751953125,
+      "paired_ref_loss": 0.0006685230419223889,
+      "independent_ref_loss": 0.0018898015680968332,
+      "direction": 0,
+      "product": {
+        "count": [
+          163057699615,
+          469934267561,
+          466519508519,
+          152081
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.575702978728259,
+        "loss": 0.0019126035075680285
+      },
+      "distinct": {
+        "count": [
+          162292794965,
+          467132560357,
+          463655205675,
+          144027
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.5758271063207361,
+        "loss": 0.0019141314394101256
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 5742,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 5742,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 3828,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.244140625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0008282992168258494,
+      "direction": 1,
+      "product": {
+        "count": [
+          264927232,
+          0,
+          808814592
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.2467327117919922,
+        "loss": 0.0008370934249169926
+      },
+      "distinct": {
+        "count": [
+          264409796,
+          0,
+          806188348
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.24697389723851415,
+        "loss": 0.000837911698059629
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 3828,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.244140625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0008282992168258494,
+      "direction": 1,
+      "product": {
+        "count": [
+          271285480448,
+          0,
+          828226125824,
+          21504
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.24673272669315338,
+        "loss": 0.0008370939999730239
+      },
+      "distinct": {
+        "count": [
+          269962396611,
+          0,
+          823118287993,
+          20420
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.2469739112493735,
+        "loss": 0.0008379122465856913
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 2871,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3115234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.001056909800669784,
+      "direction": 1,
+      "product": {
+        "count": [
+          336904614,
+          13119,
+          736824091
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.31377909053117037,
+        "loss": 0.001064854433246265
+      },
+      "distinct": {
+        "count": [
+          336246586,
+          12878,
+          734338680
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.3140856033466092,
+        "loss": 0.0010658898233400803
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 2871,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3115234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.001056909800669784,
+      "direction": 1,
+      "product": {
+        "count": [
+          344943209622,
+          13303463,
+          754439764216,
+          115350475
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3138410316387308,
+        "loss": 0.0010678752440934905
+      },
+      "distinct": {
+        "count": [
+          343260781800,
+          13042062,
+          749692620176,
+          114260986
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.3141470554458835,
+        "loss": 0.0010688993060354631
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 1435,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.392578125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0015651734393625396,
+      "direction": 1,
+      "product": {
+        "count": [
+          407692879,
+          8916251,
+          657132694
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3879974875599146,
+        "loss": 0.001514717039649079
+      },
+      "distinct": {
+        "count": [
+          406889033,
+          8888740,
+          654820371
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.38836025947752806,
+        "loss": 0.0015159164469094298
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 1435,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.4033203125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002023512710983518,
+      "direction": 1,
+      "product": {
+        "count": [
+          408343567957,
+          8560011618,
+          660740512366,
+          21867535835
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.399060004756393,
+        "loss": 0.002073228474654251
+      },
+      "distinct": {
+        "count": [
+          406323876285,
+          8517567140,
+          656483633353,
+          21755628246
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.3994188806593324,
+        "loss": 0.0020750049836753635
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 717,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.458984375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002676890361424151,
+      "direction": 1,
+      "product": {
+        "count": [
+          428664539,
+          53077388,
+          591999897
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.4486571317538619,
+        "loss": 0.002702935260047888
+      },
+      "distinct": {
+        "count": [
+          427779289,
+          52952276,
+          589866579
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.44903082234373837,
+        "loss": 0.0027048788325346323
+      }
+    },
+    {
+      "tag": "rpe1_0",
+      "m": 717,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.498046875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004656994098312847,
+      "direction": 1,
+      "product": {
+        "count": [
+          401637182073,
+          45993241587,
+          560886517444,
+          90994686672
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.4898766840888129,
+        "loss": 0.004880642404180057
+      },
+      "distinct": {
+        "count": [
+          399551226906,
+          45789644727,
+          557180637965,
+          90559195426
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.49026578238542196,
+        "loss": 0.004885765064183621
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 5742,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 5742,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 3828,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          27648,
+          1073714176
+        ],
+        "denominator": 1073741824,
+        "displacement": 2.574920654296875e-05,
+        "loss": 6.136429519518798e-07
+      },
+      "distinct": {
+        "count": [
+          0,
+          27594,
+          1070570550
+        ],
+        "denominator": 1070598144,
+        "displacement": 2.5774376832821133e-05,
+        "loss": 6.142427984347262e-07
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 3828,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0009765625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 2.1829201972293284e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          25937920,
+          1098374918144,
+          1110771712
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.001033831387758255,
+        "loss": 2.3144215965266457e-05
+      },
+      "distinct": {
+        "count": [
+          0,
+          25834363,
+          1091949517683,
+          1105352978
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0010348616856933335,
+        "loss": 2.316731144673601e-05
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 2871,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0029296875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 6.981893142208055e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          214823,
+          2703362,
+          1070823639
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.00271777156740427,
+        "loss": 6.571986538168704e-05
+      },
+      "distinct": {
+        "count": [
+          214582,
+          2698046,
+          1067685516
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0027205614135643597,
+        "loss": 6.578807454784213e-05
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 2871,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0166015625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0003739839838657863,
+      "direction": 0,
+      "product": {
+        "count": [
+          156372433,
+          2309387647,
+          1079872437349,
+          17173430347
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.017861739640466112,
+        "loss": 0.00040325698724027537
+      },
+      "distinct": {
+        "count": [
+          155816240,
+          2299894787,
+          1073535846466,
+          17089147531
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.01788052654133243,
+        "loss": 0.00040368440619549
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 1435,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0673828125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0017033381857649572,
+      "direction": 1,
+      "product": {
+        "count": [
+          18820698,
+          49400184,
+          1005520942
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.06353564746677876,
+        "loss": 0.001597487750782116
+      },
+      "distinct": {
+        "count": [
+          18796778,
+          49296150,
+          1002505216
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.06360269572819288,
+        "loss": 0.001599224093364301
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 1435,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1484375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.003461316064132066,
+      "direction": 1,
+      "product": {
+        "count": [
+          13410979984,
+          37013134818,
+          938664231864,
+          110423281110
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.14628985437593656,
+        "loss": 0.0033958241396302834
+      },
+      "distinct": {
+        "count": [
+          13361313992,
+          36850446330,
+          933007403389,
+          109861541313
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.14644234492409725,
+        "loss": 0.003399469607337458
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 717,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.005002819581914077,
+      "direction": 1,
+      "product": {
+        "count": [
+          69829526,
+          126778784,
+          877133514
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.18310575745999813,
+        "loss": 0.004672888188965026
+      },
+      "distinct": {
+        "count": [
+          69738357,
+          126496022,
+          874363765
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.18329415205860844,
+        "loss": 0.004677880969959669
+      }
+    },
+    {
+      "tag": "rpe1_1",
+      "m": 717,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.345703125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00817863197410592,
+      "direction": 1,
+      "product": {
+        "count": [
+          48287253344,
+          91853710923,
+          749194609219,
+          210176054290
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3186114723184801,
+        "loss": 0.007519191288527175
+      },
+      "distinct": {
+        "count": [
+          48102653141,
+          91433550605,
+          744473521779,
+          209070979499
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.318921724299713,
+        "loss": 0.007526842556399623
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 5742,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 5742,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 3828,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 3.2024037028208696e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          27213,
+          1505179,
+          1072209432
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0014271512627601624,
+        "loss": 2.3546301647071038e-05
+      },
+      "distinct": {
+        "count": [
+          27185,
+          1502237,
+          1069068722
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0014285677670669017,
+        "loss": 2.35698056892155e-05
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 3828,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0029296875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 5.4141778470945105e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          27103553,
+          1521523536,
+          1096839576639,
+          1123424048
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.002430216351967829,
+        "loss": 4.6377097275932684e-05
+      },
+      "distinct": {
+        "count": [
+          27021319,
+          1514452222,
+          1090420680019,
+          1118551464
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.002433511993006565,
+        "loss": 4.644124994303322e-05
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 2871,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00039556230029071625,
+      "direction": 0,
+      "product": {
+        "count": [
+          2685658,
+          21320937,
+          1049735229
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.022357883863151073,
+        "loss": 0.0003810242694044663
+      },
+      "distinct": {
+        "count": [
+          2682253,
+          21278437,
+          1046637454
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.022380657144124516,
+        "loss": 0.0003814217028552768
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 2871,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.037109375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0007296335722035542,
+      "direction": 1,
+      "product": {
+        "count": [
+          2411044888,
+          20173507368,
+          1058518903366,
+          18408172154
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.037282665662132786,
+        "loss": 0.0007286317156368826
+      },
+      "distinct": {
+        "count": [
+          2402789403,
+          20080381637,
+          1052274690211,
+          18322843773
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.03733120036374993,
+        "loss": 0.0007295861545299082
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 1435,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.158203125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002830697974281354,
+      "direction": 1,
+      "product": {
+        "count": [
+          46475024,
+          113842253,
+          913424547
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.14930709917098284,
+        "loss": 0.0026979251579576403
+      },
+      "distinct": {
+        "count": [
+          46412571,
+          113595953,
+          910589620
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.14945712814536694,
+        "loss": 0.002700781983666678
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 1435,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2314453125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004585333580988801,
+      "direction": 1,
+      "product": {
+        "count": [
+          37696210407,
+          95261293490,
+          852820250573,
+          113733873306
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.22436450053919543,
+        "loss": 0.004523382745764505
+      },
+      "distinct": {
+        "count": [
+          37557769965,
+          94820678309,
+          847554202639,
+          113148054111
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.2246188238951754,
+        "loss": 0.004528440083187964
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 717,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.30859375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.005741866135565794,
+      "direction": 1,
+      "product": {
+        "count": [
+          117535456,
+          192856133,
+          763350235
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.28907469380646944,
+        "loss": 0.005371603746224439
+      },
+      "distinct": {
+        "count": [
+          117371633,
+          192402405,
+          760824106
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.2893466981388677,
+        "loss": 0.005377035687316767
+      }
+    },
+    {
+      "tag": "rpe1_2",
+      "m": 717,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.419921875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.008576064137163972,
+      "direction": 1,
+      "product": {
+        "count": [
+          86204921767,
+          145541262989,
+          654223201577,
+          213542241443
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.40498746438879607,
+        "loss": 0.008307143318849812
+      },
+      "distinct": {
+        "count": [
+          85869832940,
+          144846096714,
+          649979887411,
+          212384887959
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.40536880358094984,
+        "loss": 0.008314813031923808
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 5742,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 5742,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 3828,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.001953125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 3.2503832517953146e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          189563,
+          2163749,
+          1071388512
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.002191692590713501,
+        "loss": 3.721980092719016e-05
+      },
+      "distinct": {
+        "count": [
+          189350,
+          2159485,
+          1068249309
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0021939464524235452,
+        "loss": 3.725865897305043e-05
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 3828,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0029296875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 5.9096645255143606e-05,
+      "direction": 0,
+      "product": {
+        "count": [
+          192218218,
+          2207204936,
+          1097030546183,
+          81658439
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0022565305634998367,
+        "loss": 3.907798335345215e-05
+      },
+      "distinct": {
+        "count": [
+          191434471,
+          2196377555,
+          1090611493939,
+          81399059
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.002258946730695266,
+        "loss": 3.9121623085085474e-05
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 2871,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0244140625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0004227981817767608,
+      "direction": 1,
+      "product": {
+        "count": [
+          5919855,
+          21850911,
+          1045971058
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.025863541290163994,
+        "loss": 0.0004537086227341908
+      },
+      "distinct": {
+        "count": [
+          5913097,
+          21806799,
+          1042878248
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.025891970909301287,
+        "loss": 0.00045422346748551364
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 2871,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0283203125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0005291694327255226,
+      "direction": 1,
+      "product": {
+        "count": [
+          5873045144,
+          21869841394,
+          1067006558315,
+          4762182923
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.029563188455540512,
+        "loss": 0.0005604155575150876
+      },
+      "distinct": {
+        "count": [
+          5850260691,
+          21760371599,
+          1060724519991,
+          4745552743
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.029600911336450264,
+        "loss": 0.0005611967612422004
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 1435,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1640625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002953075648089742,
+      "direction": 1,
+      "product": {
+        "count": [
+          62027492,
+          117318209,
+          894396123
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.1670287000015378,
+        "loss": 0.0030236997486476655
+      },
+      "distinct": {
+        "count": [
+          61946148,
+          117057389,
+          891594607
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.16719955849278967,
+        "loss": 0.0030269387429288684
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 1435,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.212890625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004452352146254768,
+      "direction": 1,
+      "product": {
+        "count": [
+          55512672988,
+          107283029234,
+          872730419590,
+          63985505964
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.20625630730683042,
+        "loss": 0.004262002459351019
+      },
+      "distinct": {
+        "count": [
+          55305067110,
+          106706758656,
+          867361747073,
+          63707132185
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.2064979803536502,
+        "loss": 0.004267405552398299
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 717,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2939453125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.005333209158289717,
+      "direction": 1,
+      "product": {
+        "count": [
+          133238349,
+          199142292,
+          741361183
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.3095535943284631,
+        "loss": 0.005675735190839277
+      },
+      "distinct": {
+        "count": [
+          133058523,
+          198670974,
+          738868647
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.3098543546513004,
+        "loss": 0.005681570044631328
+      }
+    },
+    {
+      "tag": "rpe1_3",
+      "m": 717,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3798828125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.008105885816562894,
+      "direction": 1,
+      "product": {
+        "count": [
+          110084956482,
+          167048339937,
+          665698257613,
+          156680073744
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.3945509617215066,
+        "loss": 0.008497963667706644
+      },
+      "distinct": {
+        "count": [
+          109673542746,
+          166181636836,
+          661347118481,
+          155878406961
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.39496954301605824,
+        "loss": 0.008506939505130475
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 5742,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1073741824
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1070598144
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 5742,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0,
+      "direction": 0,
+      "product": {
+        "count": [
+          0,
+          0,
+          1099511627776,
+          0
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0,
+        "loss": 0.0
+      },
+      "distinct": {
+        "count": [
+          0,
+          0,
+          1093080705024,
+          0
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.0,
+        "loss": 0.0
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 3828,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0234375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0002561061422965997,
+      "direction": 0,
+      "product": {
+        "count": [
+          23463855,
+          1124,
+          1050276845
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.021853464655578136,
+        "loss": 0.00023881425772961148
+      },
+      "distinct": {
+        "count": [
+          23418027,
+          1122,
+          1047178995
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.02187482682577857,
+        "loss": 0.00023904770612450527
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 3828,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.0322265625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0003975483977006906,
+      "direction": 1,
+      "product": {
+        "count": [
+          22486755568,
+          759824,
+          1060640102564,
+          16384009820
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.0353534462301468,
+        "loss": 0.00045560404150826414
+      },
+      "distinct": {
+        "count": [
+          22376935628,
+          756228,
+          1054387617383,
+          16315395785
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.03539819837927749,
+        "loss": 0.0004562088203147214
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 2871,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.072265625,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0007896606054145158,
+      "direction": 1,
+      "product": {
+        "count": [
+          74580804,
+          395004,
+          998766016
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.06982666254043579,
+        "loss": 0.0007690468107899894
+      },
+      "distinct": {
+        "count": [
+          74435000,
+          394477,
+          995768667
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.06989501842439216,
+        "loss": 0.0007698033981626471
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 2871,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.1142578125,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.0014891504395231133,
+      "direction": 1,
+      "product": {
+        "count": [
+          66125553191,
+          347220482,
+          969597696820,
+          63441157283
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.11815603189097601,
+        "loss": 0.0015645532453003464
+      },
+      "distinct": {
+        "count": [
+          65817085272,
+          346024173,
+          963771748546,
+          63145847033
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.11829772118716597,
+        "loss": 0.0015664362301247535
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 1435,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.2099609375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.002534680072922851,
+      "direction": 1,
+      "product": {
+        "count": [
+          205561295,
+          20849421,
+          847331108
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.21086141094565392,
+        "loss": 0.0026227855266727556
+      },
+      "distinct": {
+        "count": [
+          205146437,
+          20811651,
+          844640056
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.21105779910636568,
+        "loss": 0.0026252882391838133
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 1435,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.34375,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.00476310753807407,
+      "direction": 1,
+      "product": {
+        "count": [
+          156887563806,
+          12863621366,
+          722679539023,
+          207080903581
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.34272678817887936,
+        "loss": 0.004812669358438049
+      },
+      "distinct": {
+        "count": [
+          156202350062,
+          12803824832,
+          718084553099,
+          205989977031
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.34306355441226677,
+        "loss": 0.004817092631233853
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 717,
+      "roster": "three",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0,
+      "independent": 0.3310546875,
+      "paired_ref_loss": 0.0,
+      "independent_ref_loss": 0.004915637020124856,
+      "direction": 1,
+      "product": {
+        "count": [
+          268480854,
+          87812150,
+          717448820
+        ],
+        "denominator": 1073741824,
+        "displacement": 0.331823717802763,
+        "loss": 0.004968019863485691
+      },
+      "distinct": {
+        "count": [
+          267894162,
+          87669298,
+          715034684
+        ],
+        "denominator": 1070598144,
+        "displacement": 0.332116641517361,
+        "loss": 0.0049729719055319945
+      }
+    },
+    {
+      "tag": "rpe1_4",
+      "m": 717,
+      "roster": "four",
+      "reference": 2,
+      "expected": 2,
+      "paired": 0.0029296875,
+      "independent": 0.51953125,
+      "paired_ref_loss": 4.5634003399934757e-05,
+      "independent_ref_loss": 0.007844681831345499,
+      "direction": 1,
+      "product": {
+        "count": [
+          186702535938,
+          53321582519,
+          552511176790,
+          306976332529
+        ],
+        "denominator": 1099511627776,
+        "displacement": 0.4974940120391693,
+        "loss": 0.007530107209006652
+      },
+      "distinct": {
+        "count": [
+          185847857927,
+          53084962217,
+          548832907930,
+          305314976950
+        ],
+        "denominator": 1093080705024,
+        "displacement": 0.49790266591710663,
+        "loss": 0.007536272880206891
+      }
+    }
+  ]
+}

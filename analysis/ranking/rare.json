@@ -1,0 +1,27 @@
+{
+  "pairs": 499,
+  "n": 7275,
+  "exponent": 26,
+  "minor_mod_1000003": 53315,
+  "unresolved": [
+    0,
+    1,
+    8,
+    0,
+    5
+  ],
+  "bounds": [
+    {
+      "m": 454,
+      "single": 3.501909223382451e-14,
+      "either_orientation_union": 5.603054757411922e-13,
+      "max_gap_correction": 2.2412219029647687e-12
+    },
+    {
+      "m": 909,
+      "single": 2.079929807683976e-26,
+      "either_orientation_union": 3.3278876922943617e-25,
+      "max_gap_correction": 1.3311550769177447e-24
+    }
+  ]
+}

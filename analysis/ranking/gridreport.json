@@ -1,0 +1,1912 @@
+[
+  {
+    "fold": 1,
+    "width": 500,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          2
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.01674108065985125,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          2
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.016759887916498246,
+      "risk": 0.0
+    },
+    "min_additive": 0.2472060503140208,
+    "gap909": [
+      0.07394015694873574,
+      0.07501672638452485
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 500,
+    "calibrated": false,
+    "conditional": true,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.12861094327531594,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.1286244451142872,
+      "risk": 0.0
+    },
+    "min_additive": 0.16296988027356268,
+    "gap909": [
+      0.13440839303293217,
+      0.13526210257340054
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 500,
+    "calibrated": false,
+    "conditional": true,
+    "base": {
+      "runs": [
+        [
+          454,
+          554,
+          -1
+        ],
+        [
+          555,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 101,
+      "decisive": 90,
+      "lead": -0.003176735467231517,
+      "risk": 0.003176735467231517
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 165,
+      "lead": 5.029787785616089e-06,
+      "risk": 0.0
+    },
+    "min_additive": 0.3162013810362042,
+    "gap909": [
+      0.05089049539418835,
+      0.05229177146528634
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 500,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.12681089244357396,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.12682277931847602,
+      "risk": 0.0
+    },
+    "min_additive": 0.16053311454853433,
+    "gap909": [
+      0.21206221697275254,
+      0.21291474444055034
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 500,
+    "calibrated": false,
+    "conditional": true,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09693305608387481,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.0969803575968597,
+      "risk": 0.0
+    },
+    "min_additive": 0.23066239329972058,
+    "gap909": [
+      0.14080495165815815,
+      0.14198373869103126
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 1000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.010830502774194813,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.010832635535957648,
+      "risk": 0.0
+    },
+    "min_additive": 0.27722936210978033,
+    "gap909": [
+      0.062284055177070426,
+      0.06326015843046562
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 1000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.12112266132412622,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.12113001718294418,
+      "risk": 0.0
+    },
+    "min_additive": 0.16881790843409583,
+    "gap909": [
+      0.1250732709048882,
+      0.1258480807665464
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 1000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 352,
+      "lead": 0.002134826999524575,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 353,
+      "lead": 0.002167655064524505,
+      "risk": 0.0
+    },
+    "min_additive": 0.3289468228393629,
+    "gap909": [
+      0.023879421114130193,
+      0.025015489600932306
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 1000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.13885755466251504,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.13886764468382604,
+      "risk": 0.0
+    },
+    "min_additive": 0.17826656239750885,
+    "gap909": [
+      0.21123763578535965,
+      0.21199907289133627
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 1000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.10197147716824174,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.10199977298741875,
+      "risk": 0.0
+    },
+    "min_additive": 0.2589834009824785,
+    "gap909": [
+      0.11220773884496409,
+      0.11321071931467251
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 2000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03517434949714591,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03519009646019726,
+      "risk": 0.0
+    },
+    "min_additive": 0.27944019881405013,
+    "gap909": [
+      0.037257670231424095,
+      0.03824057294312618
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 2000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09735399798646435,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09735456466929918,
+      "risk": 0.0
+    },
+    "min_additive": 0.18151588201528823,
+    "gap909": [
+      0.0992910282975421,
+      0.10008962966334671
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 2000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 340,
+      "lead": 0.0025379288274567867,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 341,
+      "lead": 0.0025640358549173545,
+      "risk": 0.0
+    },
+    "min_additive": 0.3281835803911546,
+    "gap909": [
+      -0.012977541373857957,
+      -0.011934074310574827
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 2000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.1620014592541575,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.1620190336431198,
+      "risk": 0.0
+    },
+    "min_additive": 0.18804872903873324,
+    "gap909": [
+      0.1885131777753573,
+      0.1892912509282967
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 2000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.06722217738090287,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.06723736886890104,
+      "risk": 0.0
+    },
+    "min_additive": 0.2810741102804116,
+    "gap909": [
+      0.07400241452888157,
+      0.07498029349221128
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 4000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.024747782134439726,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.02476800984906709,
+      "risk": 0.0
+    },
+    "min_additive": 0.2670482986903253,
+    "gap909": [
+      0.026833906691810978,
+      0.027886040027361256
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 4000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.0808584159200698,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.08086093068136425,
+      "risk": 0.0
+    },
+    "min_additive": 0.17284398618226535,
+    "gap909": [
+      0.082825051158399,
+      0.0837210717052655
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 4000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.022127348977242896,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.02216384352120405,
+      "risk": 0.0
+    },
+    "min_additive": 0.3024481984356837,
+    "gap909": [
+      -0.035056859050966435,
+      -0.03397684898397725
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 4000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.1493507478568683,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.14937443478558693,
+      "risk": 0.0
+    },
+    "min_additive": 0.17804885920114938,
+    "gap909": [
+      0.16295906697037102,
+      0.16387942149771867
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 4000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.056330692471758405,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.056334467073885466,
+      "risk": 0.0
+    },
+    "min_additive": 0.2827751650451955,
+    "gap909": [
+      0.06030051214740834,
+      0.06138388383073333
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 8000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 447,
+      "lead": 0.004803783474956561,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 448,
+      "lead": 0.0048269988115851314,
+      "risk": 0.0
+    },
+    "min_additive": 0.27700140186308797,
+    "gap909": [
+      0.006843999462436318,
+      0.007923509432162808
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 8000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.06510268996642585,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.06510615953999782,
+      "risk": 0.0
+    },
+    "min_additive": 0.17494855305587945,
+    "gap909": [
+      0.06701091750407569,
+      0.06793728321403675
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 8000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.033106598652660246,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.033152934644936245,
+      "risk": 0.0
+    },
+    "min_additive": 0.2908630968823943,
+    "gap909": [
+      -0.04841734533049462,
+      -0.04733966787134316
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 8000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.13398165202342616,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.13398888387456914,
+      "risk": 0.0
+    },
+    "min_additive": 0.177535167296849,
+    "gap909": [
+      0.13613587295990248,
+      0.13714623585513236
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 8000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.051023616897209086,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.05102519270461892,
+      "risk": 0.0
+    },
+    "min_additive": 0.2906275681462038,
+    "gap909": [
+      0.05340552090138765,
+      0.05446435551210107
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 12000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          743,
+          0
+        ],
+        [
+          744,
+          909,
+          -1
+        ]
+      ],
+      "unresolved": 166,
+      "decisive": 165,
+      "lead": -0.0030805250669730115,
+      "risk": 0.0030805250669730115
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          816,
+          0
+        ],
+        [
+          817,
+          853,
+          -1
+        ],
+        [
+          854,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 37,
+      "decisive": 165,
+      "lead": -0.0005689431532736478,
+      "risk": 0.0005689431532736478
+    },
+    "min_additive": 0.28977424353401465,
+    "gap909": [
+      -0.002627798143718345,
+      -0.001552776612567456
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 12000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.05125943879559564,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.05126299595148249,
+      "risk": 0.0
+    },
+    "min_additive": 0.18443920743702716,
+    "gap909": [
+      0.053156600984465806,
+      0.05409245708342376
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 12000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.044081593270480134,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04413015752261577,
+      "risk": 0.0
+    },
+    "min_additive": 0.28650867009577974,
+    "gap909": [
+      -0.05990833520709819,
+      -0.05883585771386911
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 12000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.11132554816486982,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.11133334964736466,
+      "risk": 0.0
+    },
+    "min_additive": 0.19219955148147458,
+    "gap909": [
+      0.11345729253091814,
+      0.11447789114953363
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 12000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.05133272330784507,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.05133466998487528,
+      "risk": 0.0
+    },
+    "min_additive": 0.3000621452915844,
+    "gap909": [
+      0.0535937535296786,
+      0.054596831115717795
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 16000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          617,
+          0
+        ],
+        [
+          618,
+          796,
+          -1
+        ],
+        [
+          797,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 179,
+      "decisive": 72,
+      "lead": -0.0037270508431056005,
+      "risk": 0.0037270508431056005
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          681,
+          0
+        ],
+        [
+          682,
+          713,
+          -1
+        ],
+        [
+          714,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 32,
+      "decisive": 73,
+      "lead": -0.0006732240296487744,
+      "risk": 0.0006732240296487744
+    },
+    "min_additive": 0.2916828809803694,
+    "gap909": [
+      -0.007575169968592414,
+      -0.006472496704414414
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 16000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.043468094034849795,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04347150737173961,
+      "risk": 0.0
+    },
+    "min_additive": 0.19118806617799752,
+    "gap909": [
+      0.04537834068172356,
+      0.04632441152121611
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 16000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04892925666016565,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04897809557988031,
+      "risk": 0.0
+    },
+    "min_additive": 0.28542449214034665,
+    "gap909": [
+      -0.06485566272464402,
+      -0.06377263365807519
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 16000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.10099051123909433,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.10099835754744953,
+      "risk": 0.0
+    },
+    "min_additive": 0.19958679679109734,
+    "gap909": [
+      0.10315768833187214,
+      0.10420313792194434
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 16000,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.0493019688313531,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04930400046215055,
+      "risk": 0.0
+    },
+    "min_additive": 0.3050121569962727,
+    "gap909": [
+      0.05155283207298397,
+      0.052550781446140546
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 19264,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          569,
+          0
+        ],
+        [
+          570,
+          738,
+          -1
+        ],
+        [
+          739,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 169,
+      "decisive": 70,
+      "lead": -0.004053033578056515,
+      "risk": 0.004053033578056515
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          630,
+          0
+        ],
+        [
+          631,
+          660,
+          -1
+        ],
+        [
+          661,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 30,
+      "decisive": 70,
+      "lead": -0.000737458259168895,
+      "risk": 0.000737458259168895
+    },
+    "min_additive": 0.29099925320032455,
+    "gap909": [
+      -0.009953888377878058,
+      -0.008836782626270877
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 19264,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03956842173403725,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.039571758609935524,
+      "risk": 0.0
+    },
+    "min_additive": 0.194543931912504,
+    "gap909": [
+      0.04148641203858705,
+      0.04243779627898087
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 19264,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.051316381789689294,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.051365327740122695,
+      "risk": 0.0
+    },
+    "min_additive": 0.2849163027527612,
+    "gap909": [
+      -0.06728638260301877,
+      -0.06619794889588643
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 19264,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09579887660267734,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09580673565473308,
+      "risk": 0.0
+    },
+    "min_additive": 0.2033179224025173,
+    "gap909": [
+      0.09798491055012727,
+      0.09904305838648722
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 19264,
+    "calibrated": false,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04821788961679424,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.04821995889819654,
+      "risk": 0.0
+    },
+    "min_additive": 0.3074506362468741,
+    "gap909": [
+      0.05046450878838347,
+      0.05145998609664684
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 12000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.020323426627023584,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.020323426627023584,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      -0.02920620681935287,
+      -0.024017592786124316
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 12000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.050009404982560075,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.050009404982560075,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      0.050009404982560075,
+      0.0549385294941565
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 12000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.07060811277608096,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.07060811277608096,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      -0.07665193408435467,
+      -0.07124963113790062
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 12000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.1058143875893005,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.1058143875893005,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      0.1058143875893005,
+      0.11193262811015138
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 12000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03860027550129815,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03860027550129815,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      0.04269075817823598,
+      0.049033432236701424
+    ]
+  },
+  {
+    "fold": 1,
+    "width": 16000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.02528229877842232,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.02528229877842232,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      -0.03418554603395268,
+      -0.028938958082869563
+    ]
+  },
+  {
+    "fold": 2,
+    "width": 16000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.0421203505918355,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.0421203505918355,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      0.0421203505918355,
+      0.04712684489059882
+    ]
+  },
+  {
+    "fold": 3,
+    "width": 16000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.07581013889041785,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          1
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.07581013889041785,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      -0.08180899562927194,
+      -0.07637001241276606
+    ]
+  },
+  {
+    "fold": 4,
+    "width": 16000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09533271786172737,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.09533271786172737,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      0.09533271786172737,
+      0.1015651794368213
+    ]
+  },
+  {
+    "fold": 5,
+    "width": 16000,
+    "calibrated": true,
+    "conditional": false,
+    "base": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03650587228448962,
+      "risk": 0.0
+    },
+    "updated": {
+      "runs": [
+        [
+          454,
+          909,
+          0
+        ]
+      ],
+      "unresolved": 0,
+      "decisive": 456,
+      "lead": 0.03650587228448962,
+      "risk": 0.0
+    },
+    "min_additive": null,
+    "gap909": [
+      0.040570415186020725,
+      0.04690842487762964
+    ]
+  }
+]

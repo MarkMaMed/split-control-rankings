@@ -1,0 +1,10 @@
+name: split-control-rankings
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - pip
+  - pip:
+      - numpy==2.4.6
+      - scipy==1.18.0
+      - matplotlib==3.11.1
